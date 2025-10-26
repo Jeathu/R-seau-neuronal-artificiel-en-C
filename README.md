@@ -67,3 +67,5 @@ Les affichages sont synchronisés à l’aide d’un **mutex** pour éviter les 
 ### Compilation :
 ```bash
 gcc -pthread -o neural_network main.c
+
+./main.c
